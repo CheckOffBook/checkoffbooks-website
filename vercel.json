@@ -87,6 +87,34 @@
     {
       "source": "/resources/bookkeeping-from-bank-statements",
       "destination": "/resources/bookkeeping-from-bank-statements.html"
+    },
+    {
+      "source": "/answers",
+      "destination": "/answers/index.html"
+    },
+    {
+      "source": "/answers/bookkeeping-from-bank-statements-only",
+      "destination": "/answers/bookkeeping-from-bank-statements-only.html"
+    },
+    {
+      "source": "/answers/do-i-need-quickbooks",
+      "destination": "/answers/do-i-need-quickbooks.html"
+    },
+    {
+      "source": "/answers/is-it-safe-to-send-bank-statements-to-a-bookkeeper",
+      "destination": "/answers/is-it-safe-to-send-bank-statements-to-a-bookkeeper.html"
+    },
+    {
+      "source": "/answers/bookkeeper-vs-tax-preparer",
+      "destination": "/answers/bookkeeper-vs-tax-preparer.html"
+    },
+    {
+      "source": "/answers/monthly-bookkeeping-reports-small-business",
+      "destination": "/answers/monthly-bookkeeping-reports-small-business.html"
+    },
+    {
+      "source": "/answers/how-far-behind-on-bookkeeping-is-too-far",
+      "destination": "/answers/how-far-behind-on-bookkeeping-is-too-far.html"
     }
   ]
 }
