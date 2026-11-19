@@ -115,6 +115,10 @@
     {
       "source": "/answers/how-far-behind-on-bookkeeping-is-too-far",
       "destination": "/answers/how-far-behind-on-bookkeeping-is-too-far.html"
+    },
+    {
+      "source": "/resources/how-to-download-bank-statements-pdf-csv",
+      "destination": "/resources/how-to-download-bank-statements-pdf-csv.html"
     }
   ]
 }
