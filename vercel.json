@@ -119,6 +119,10 @@
     {
       "source": "/resources/how-to-download-bank-statements-pdf-csv",
       "destination": "/resources/how-to-download-bank-statements-pdf-csv.html"
+    },
+    {
+      "source": "/resources/bookkeeping-for-landscapers",
+      "destination": "/resources/bookkeeping-for-landscapers.html"
     }
   ]
 }
