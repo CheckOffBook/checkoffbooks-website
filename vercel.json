@@ -123,6 +123,10 @@
     {
       "source": "/resources/bookkeeping-for-landscapers",
       "destination": "/resources/bookkeeping-for-landscapers.html"
+    },
+    {
+      "source": "/resources/how-to-read-a-cash-basis-profit-and-loss",
+      "destination": "/resources/how-to-read-a-cash-basis-profit-and-loss.html"
     }
   ]
 }
