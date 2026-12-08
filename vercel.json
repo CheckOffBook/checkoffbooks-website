@@ -135,6 +135,10 @@
     {
       "source": "/resources/bookkeeping-without-accounting-software",
       "destination": "/resources/bookkeeping-without-accounting-software.html"
+    },
+    {
+      "source": "/resources/bookkeeping-for-real-estate-agents",
+      "destination": "/resources/bookkeeping-for-real-estate-agents.html"
     }
   ]
 }
