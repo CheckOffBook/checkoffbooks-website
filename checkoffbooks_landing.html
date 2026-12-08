@@ -49,7 +49,25 @@
         "@type": "BusinessAudience",
         "audienceType": "Small businesses"
       },
-      "description": "Monthly cash-basis bookkeeping from bank and credit-card statements, including transaction categorization, reconciliation, and review-ready Profit & Loss reporting."
+      "description": "Monthly cash-basis bookkeeping from bank and credit-card statements, including transaction categorization, reconciliation, and review-ready Profit & Loss reporting.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "CheckOff Books subscription",
+          "description": "Up to 3 accounts, $10/month for each additional account. Pay annually: $790/year instead of $948. Cancel anytime. Sign up directly, no trial required.",
+          "price": "79",
+          "priceCurrency": "USD",
+          "url": "https://app.checkoffbooks.com/get-started"
+        },
+        {
+          "@type": "Offer",
+          "name": "Free trial: 1 account, 1 month",
+          "description": "One statement (most recent full month) for one account, no credit card. Open to new clients who sign up by December 31, 2026. Not for catch-up months or multiple accounts; subscribe instead for those.",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://www.checkoffbooks.com/free-trial"
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -111,6 +129,8 @@
   .navlinks { display: flex; align-items: center; gap: 30px; }
   .navlinks a { font-size: 14.5px; font-weight: 600; text-decoration: none; color: var(--ink-soft); }
   .navlinks a:hover { color: var(--ink); }
+  .nav-ctas { display: flex; align-items: center; gap: 10px; }
+  @media (max-width: 480px) { .nav-ctas .btn.outline { display: none; } }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     background: var(--blue); color: #fff; font-weight: 700; font-size: 15px;
@@ -300,7 +320,10 @@
       <a href="/statement-based-bookkeeping">Our service</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="/free-trial" class="btn small">Start today for free</a>
+    <div class="nav-ctas">
+      <a href="https://app.checkoffbooks.com/get-started" class="btn outline small">Subscribe now</a>
+      <a href="/free-trial" class="btn small">Try 1 month free</a>
+    </div>
   </div>
 </header>
 
@@ -316,7 +339,8 @@
           <span><strong>Built for small businesses.</strong></span>
         </p>
         <div class="hero-ctas">
-          <a href="/free-trial" class="btn">Start today for free</a>
+          <a href="/free-trial" class="btn">Try 1 month free</a>
+          <a href="https://app.checkoffbooks.com/get-started" class="btn outline">Subscribe now</a>
           <a href="#how" class="btn outline">See how it works</a>
         </div>
         <p class="hero-fineprint">Free trial: one statement (your most recent full month) for one account, no credit card. After that, $79/month for up to 3 accounts. PDF or CSV only — no bank login ever required. Balance Sheet available on request.</p>
@@ -494,8 +518,8 @@
       <span class="badge" style="margin-bottom: 14px;">Free trial · 1 account · 1 month</span>
       <h2>Try it free, then $79/month</h2>
       <p>Send one statement for one account and get a review-ready, cash-basis Profit &amp; Loss in 5 business days — no credit card, no account linking, no software to learn.</p>
-      <a href="/free-trial" class="btn">Start today for free</a>
-      <span class="alt-link">Ready to go now? <a href="https://app.checkoffbooks.com/get-started">Skip the trial and start your subscription</a>.</span>
+      <a href="/free-trial" class="btn">Try 1 month free</a>
+      <span class="alt-link">Ready to go now, or need more than one month or account? <a href="https://app.checkoffbooks.com/get-started">Skip the trial and start your subscription</a>.</span>
       <div class="pricing-detail">
         <p><strong>$79/month</strong> — up to 3 accounts, PDF or CSV only. That's the price for as long as you stay; it never goes up.</p>
         <p><strong>Need more than 3?</strong> $10/month for each additional account.</p>

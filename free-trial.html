@@ -24,7 +24,7 @@
 <meta property="og:description" content="Upload one statement for one account. Get a review-ready, cash-basis P&L in 5 business days. No card, no bank linking.">
 <meta property="og:url" content="https://www.checkoffbooks.com/free-trial">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a credit card to start?", "acceptedAnswer": {"@type": "Answer", "text": "No. The trial month is free and you don't enter payment information to start it."}}, {"@type": "Question", "name": "What happens after the free month?", "acceptedAnswer": {"@type": "Answer", "text": "Once you have your P&L, you decide. If you want to keep going, it's $79/month for up to 3 accounts, the same price for as long as you stay. If not, you don't owe anything."}}, {"@type": "Question", "name": "Which statement should I send?", "acceptedAnswer": {"@type": "Answer", "text": "The most recent full-month statement for the one account you choose. If you're behind on several months, the free trial isn't the right fit. Our catch-up bookkeeping service handles that."}}, {"@type": "Question", "name": "Do I have to link my bank?", "acceptedAnswer": {"@type": "Answer", "text": "Never. You upload a PDF or CSV statement you download from your bank. No logins, no linking, no syncing."}}, {"@type": "Question", "name": "Who is this a good fit for?", "acceptedAnswer": {"@type": "Answer", "text": "Small businesses that want clean monthly numbers without running accounting software, including contractors and consultants whose CRM or job software already handles invoicing."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a credit card to start?", "acceptedAnswer": {"@type": "Answer", "text": "No. The trial month is free and you don't enter payment information to start it."}}, {"@type": "Question", "name": "What happens after the free month?", "acceptedAnswer": {"@type": "Answer", "text": "Once you have your P&L, you decide. If you want to keep going, it's $79/month for up to 3 accounts, the same price for as long as you stay. You don't have to wait: you can subscribe at any time, even before your first report is back, by signing up at app.checkoffbooks.com/get-started with the same email you used for the trial, and your portal account carries over. If not, you don't owe anything."}}, {"@type": "Question", "name": "Which statement should I send?", "acceptedAnswer": {"@type": "Answer", "text": "The most recent full-month statement for the one account you choose. If you're behind on several months, the free trial isn't the right fit. Our catch-up bookkeeping service handles that."}}, {"@type": "Question", "name": "Do I have to link my bank?", "acceptedAnswer": {"@type": "Answer", "text": "Never. You upload a PDF or CSV statement you download from your bank. No logins, no linking, no syncing."}}, {"@type": "Question", "name": "Who is this a good fit for?", "acceptedAnswer": {"@type": "Answer", "text": "Small businesses that want clean monthly numbers without running accounting software, including contractors and consultants whose CRM or job software already handles invoicing."}}]}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -71,6 +71,12 @@
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--blue); color: #fff; font-weight: 700; font-size: 15px; padding: 13px 24px; border-radius: 10px; text-decoration: none; border: none; cursor: pointer; white-space: nowrap; font-family: inherit; }
   .btn:hover { background: var(--blue-dark); }
   .btn.small { padding: 10px 18px; font-size: 14px; }
+  .btn.outline { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
+  .btn.outline:hover { border-color: var(--blue); color: var(--blue-dark); }
+  .nav-ctas { display: flex; align-items: center; gap: 10px; }
+  @media (max-width: 480px) { .nav-ctas .btn.outline { display: none; } }
+  .subscribe-note { background: var(--blue-tint); border-radius: 10px; padding: 12px 16px; font-size: 15px; margin-bottom: 18px; }
+  .subscribe-note a { font-weight: 700; color: var(--blue-dark); }
   .btn[disabled] { opacity: .6; cursor: wait; }
   .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 100px; background: var(--blue-tint); color: var(--blue-dark); }
 
@@ -149,7 +155,10 @@
 <header>
   <div class="wrap nav">
     <a href="/"><img src="/checkoffbooks-logo-email.png" alt="CheckOff Books" style="height:34px; width:auto; display:block;"></a>
-    <a href="#signup" class="btn small">Start my free month</a>
+    <div class="nav-ctas">
+      <a href="https://app.checkoffbooks.com/get-started" class="btn outline small">Subscribe now</a>
+      <a href="#signup" class="btn small">Start my free month</a>
+    </div>
   </div>
 </header>
 
@@ -157,6 +166,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
+        <p class="subscribe-note">Need to upload more than one month or account? <a href="https://app.checkoffbooks.com/get-started">Subscribe instead &rarr;</a></p>
         <span class="badge">Free trial · 1 account · 1 month</span>
         <h1>Try CheckOff Books free for a month.</h1>
         <p class="lede">Pick one bank or credit-card account. Upload its most recent monthly statement. We categorize and reconcile everything and send back a review-ready, cash-basis Profit &amp; Loss in 5 business days. You don't pay anything.</p>
@@ -257,7 +267,7 @@
         </details>
         <details>
           <summary>What happens after the free month?<span class="chev">+</span></summary>
-          <p>Once you have your P&amp;L, you decide. If you want to keep going, it's $79/month for up to 3 accounts, the same price for as long as you stay. If not, you don't owe anything.</p>
+          <p>Once you have your P&amp;L, you decide. If you want to keep going, it's $79/month for up to 3 accounts, the same price for as long as you stay. You don't have to wait: you can subscribe at any time, even before your first report is back, by signing up at app.checkoffbooks.com/get-started with the same email you used for the trial, and your portal account carries over. If not, you don't owe anything.</p>
         </details>
         <details>
           <summary>Which statement should I send?<span class="chev">+</span></summary>
