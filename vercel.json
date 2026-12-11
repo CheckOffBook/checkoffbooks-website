@@ -143,6 +143,10 @@
     {
       "source": "/resources/bookkeeping-for-real-estate-agents",
       "destination": "/resources/bookkeeping-for-real-estate-agents.html"
+    },
+    {
+      "source": "/resources/new-year-bookkeeping-checklist",
+      "destination": "/resources/new-year-bookkeeping-checklist.html"
     }
   ]
 }
