@@ -159,6 +159,10 @@
     {
       "source": "/resources/bookkeeping-for-photographers",
       "destination": "/resources/bookkeeping-for-photographers.html"
+    },
+    {
+      "source": "/resources/catch-up-bookkeeping-cost",
+      "destination": "/resources/catch-up-bookkeeping-cost.html"
     }
   ]
 }
