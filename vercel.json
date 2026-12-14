@@ -147,6 +147,18 @@
     {
       "source": "/resources/new-year-bookkeeping-checklist",
       "destination": "/resources/new-year-bookkeeping-checklist.html"
+    },
+    {
+      "source": "/resources/bookkeeping-for-salons-and-barbershops",
+      "destination": "/resources/bookkeeping-for-salons-and-barbershops.html"
+    },
+    {
+      "source": "/resources/bookkeeping-for-owner-operator-truckers",
+      "destination": "/resources/bookkeeping-for-owner-operator-truckers.html"
+    },
+    {
+      "source": "/resources/bookkeeping-for-photographers",
+      "destination": "/resources/bookkeeping-for-photographers.html"
     }
   ]
 }
