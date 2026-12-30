@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Small Business Bookkeeping from Your Statements, $79/Month | CheckOff Books">
 <meta name="twitter:description" content="Simple small-business bookkeeping from your bank and credit-card statements—without QuickBooks or bank linking.">
-<script type="application/ld+json">
+<script type="application/ld+json" data-offer>
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -343,6 +343,9 @@
           <a href="https://app.checkoffbooks.com/get-started" class="btn outline">Subscribe now</a>
           <a href="#how" class="btn outline">See how it works</a>
         </div>
+<template data-from-2027>
+        <p class="alt-link"><strong>New for 2027:</strong> go annual and store your receipts free. <a href="#get-started">See the annual plan</a></p>
+</template>
         <p class="hero-fineprint">Free trial: one statement (your most recent full month) for each of up to 3 accounts, no credit card. After that, $79/month for up to 3 accounts. PDF or CSV only — no bank login ever required. Balance Sheet available on request.</p>
       </div>
 
@@ -524,7 +527,11 @@
       <div class="pricing-detail">
         <p><strong>$79/month</strong> — up to 3 accounts, PDF or CSV only. That's the price for as long as you stay; it never goes up.</p>
         <p><strong>Need more than 3?</strong> $10/month for each additional account.</p>
-        <p><strong>Pay annually and save:</strong> 12 months for the price of 10 — $790/year instead of $948.</p>
+        <p data-until-2027><strong>Pay annually and save:</strong> 12 months for the price of 10 — $790/year instead of $948.</p>
+<template data-from-2027>
+        <p><strong>2027 annual plan:</strong> $790 instead of $948 for up to 3 accounts, January through December 2027. That's 12 months for the price of 10. <a href="https://app.checkoffbooks.com/get-started?plan=annual">Choose annual</a></p>
+        <p><strong>Free receipts with annual:</strong> snap a photo on your phone and it's saved in your portal. Up to 100 a month, annual plan only.</p>
+</template>
         <p><strong>New clients:</strong> use code <strong>FIRST50</strong> for 50% off your first month.</p>
       </div>
     </div>
@@ -547,12 +554,24 @@
         </details>
         <details>
           <summary>Does the price ever go up?<span class="chev">+</span></summary>
-          <p>No. $79/month for up to 3 accounts is the price for as long as you're a client, billed monthly — cancel anytime. Each additional account beyond 3 is $10/month. Prefer to pay once a year? Pay upfront and get 12 months for the price of 10 — $790/year instead of $948. And new clients can use code FIRST50 for 50% off their first month.</p>
+          <p data-until-2027>No. $79/month for up to 3 accounts is the price for as long as you're a client, billed monthly — cancel anytime. Each additional account beyond 3 is $10/month. Prefer to pay once a year? Pay upfront and get 12 months for the price of 10 — $790/year instead of $948. And new clients can use code FIRST50 for 50% off their first month.</p>
+<template data-from-2027>
+          <p>No. $79/month for up to 3 accounts is the price for as long as you're a client, billed monthly — cancel anytime. Each additional account beyond 3 is $10/month. Prefer to pay once a year? The 2027 annual plan is $790 instead of $948, and it stores your receipts free, up to 100 a month. And new clients can use code FIRST50 for 50% off their first month.</p>
+</template>
         </details>
         <details>
           <summary>What file types do you accept?<span class="chev">+</span></summary>
-          <p>PDF or CSV statements only. We don't accept photos or screenshots of statements — they're unreliable to read accurately, and we'd rather get your numbers right the first time.</p>
+          <p data-until-2027>PDF or CSV statements only. We don't accept photos or screenshots of statements — they're unreliable to read accurately, and we'd rather get your numbers right the first time.</p>
+<template data-from-2027>
+          <p>PDF or CSV statements only. We don't accept photos or screenshots of statements — they're unreliable to read accurately, and we'd rather get your numbers right the first time. Photos are fine for receipts on the annual plan.</p>
+</template>
         </details>
+<template data-from-2027>
+        <details>
+          <summary>Can I store my receipts?<span class="chev">+</span></summary>
+          <p>Yes, with the annual plan. Snap a photo on your phone or upload a file, and it's saved in your portal. You can add up to 100 receipts a month at no extra charge. We store them for you. We don't sort them or match them to your transactions.</p>
+        </details>
+</template>
         <details>
           <summary>What does "review-ready" mean, exactly?<span class="chev">+</span></summary>
           <p>It means your P&amp;L is done, categorized, and reconciled — ready for your eyes. Occasionally we'll flag a transaction we have a question about and note it for you to weigh in on before that cycle finalizes. That's the only back-and-forth involved, and it's optional.</p>
@@ -585,6 +604,20 @@
     </div>
   </section>
 </main>
+<script type="application/json" data-offer-2027>{"from": "Up to 3 accounts, $10/month for each additional account. Pay annually: $790/year instead of $948. Cancel anytime. Sign up directly, no trial required.", "to": "Up to 3 accounts, $10/month for each additional account. 2027 annual plan: $790 instead of $948, January through December, with free storage for up to 100 receipts a month. Cancel anytime. Sign up directly, no trial required."}</script>
+<script data-new-year>
+/* From January 1, 2027, 12:00 AM Eastern, show the 2027 wording. */
+(function () {
+  function show() {
+    document.querySelectorAll("[data-until-2027]").forEach(function (e) { e.remove(); });
+    document.querySelectorAll("template[data-from-2027]").forEach(function (t) { t.replaceWith(t.content); });
+    var ld = document.querySelector("script[data-offer]"), text = document.querySelector("script[data-offer-2027]");
+    if (ld && text) { var o = JSON.parse(text.textContent); ld.textContent = ld.textContent.split(o.from).join(o.to); text.remove(); }
+  }
+  var wait = Date.UTC(2027, 0, 1, 5) - Date.now();
+  if (wait <= 0) show(); else if (wait < 2147483647) setTimeout(show, wait);
+})();
+</script>
 
 <footer>
   <div class="wrap">

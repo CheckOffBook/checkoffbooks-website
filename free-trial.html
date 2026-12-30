@@ -246,6 +246,9 @@
             <li>Catch-up or cleanup of past months (see <a href="/catch-up-bookkeeping">catch-up bookkeeping</a>)</li>
             <li>More than 3 accounts, or more than one statement per account</li>
             <li>Balance Sheets, payroll, invoicing, or tax preparation</li>
+<template data-from-2027>
+            <li>Receipt storage (it comes with the annual plan)</li>
+</template>
             <li>Existing CheckOff Books clients</li>
           </ul>
         </div>
@@ -292,6 +295,19 @@
     </div>
   </section>
 </main>
+<script data-new-year>
+/* From January 1, 2027, 12:00 AM Eastern, show the 2027 wording. */
+(function () {
+  function show() {
+    document.querySelectorAll("[data-until-2027]").forEach(function (e) { e.remove(); });
+    document.querySelectorAll("template[data-from-2027]").forEach(function (t) { t.replaceWith(t.content); });
+    var ld = document.querySelector("script[data-offer]"), text = document.querySelector("script[data-offer-2027]");
+    if (ld && text) { var o = JSON.parse(text.textContent); ld.textContent = ld.textContent.split(o.from).join(o.to); text.remove(); }
+  }
+  var wait = Date.UTC(2027, 0, 1, 5) - Date.now();
+  if (wait <= 0) show(); else if (wait < 2147483647) setTimeout(show, wait);
+})();
+</script>
 
 <footer>
   <div class="wrap">
